@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Main cloud -->
+    <path
+        android:fillColor="#90A4AE"
+        android:pathData="M80,50 C85,45 92,45 95,52 C100,50 105,55 102,62 L102,70 L25,70 C20,70 18,65 20,60 C18,55 22,50 28,52 C30,45 38,45 42,50 C45,40 55,40 60,48 C65,42 75,45 80,50 Z"/>
+
+    <!-- Small cloud -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M70,35 C72,32 76,32 78,35 C80,33 83,35 82,38 L82,42 L60,42 C58,42 57,40 58,38 C57,36 59,34 62,35 C63,32 67,32 68,35 C69,30 73,30 75,35 C76,32 79,33 70,35 Z"/>
+
+</vector>
+

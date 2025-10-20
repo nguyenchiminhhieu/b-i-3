@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Sun (partial) -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M70,25 C60,25 52,33 52,43 C52,53 60,61 70,61 C80,61 88,53 88,43 C88,33 80,25 70,25 Z"/>
+
+    <!-- Sun rays (partial) -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M70,10 L70,20 M70,66 L70,76 M93,43 L103,43 M37,43 L47,43 M88,28 L94,22 M46,58 L52,52"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"/>
+
+    <!-- Light cloud -->
+    <path
+        android:fillColor="#B0BEC5"
+        android:pathData="M75,50 C78,47 82,47 84,50 C86,48 89,50 88,53 L88,65 L30,65 C27,65 26,62 27,59 C26,57 28,55 31,56 C32,52 36,52 38,55 C40,48 46,48 50,54 C53,50 60,52 65,56 C68,50 73,52 75,50 Z"/>
+
+</vector>
+
